@@ -1,0 +1,162 @@
+/* ApplicationForm.css */
+
+/* Container */
+.app-form-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #bfdbfe, #ffffff, #93c5fd);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+}
+
+/* Card */
+.app-form-card {
+  width: 100%;
+  max-width: 1200px;
+  background: #fff;
+  border-radius: 2rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+/* Banner */
+.app-form-banner {
+  background: linear-gradient(to right, #1e40af, #3b82f6);
+  color: #fff;
+  text-align: center;
+  padding: 32px;
+  position: relative;
+}
+.app-form-banner .logo {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  width: 56px;
+  height: 56px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.75rem;
+}
+
+/* Section Titles */
+.app-form-section h2 {
+  font-size: 1.75rem;
+  color: #1f2937;
+  margin-bottom: 24px;
+}
+
+/* Inputs */
+.app-form-input {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 1rem;
+  padding: 12px 16px;
+  outline: none;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+  transition: 0.3s;
+  font-size: 1rem;
+  margin-bottom: 16px;
+}
+.app-form-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.2);
+}
+
+/* Labels */
+.app-form-label {
+  display: block;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+/* Option buttons for checkbox/radio */
+.option-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 1rem;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  cursor: pointer;
+  transition: 0.2s;
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+.option-label:hover {
+  background: #e0f2fe;
+}
+
+/* Checkboxes & Radio */
+.app-form-checkbox,
+.app-form-radio {
+  accent-color: #3b82f6;
+  width: 20px;
+  height: 20px;
+}
+
+/* Submit button */
+.app-form-submit {
+  background: linear-gradient(to right, #2563eb, #3b82f6);
+  color: #fff;
+  padding: 12px 48px;
+  font-weight: 600;
+  border-radius: 1.5rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+.app-form-submit:hover {
+  background: linear-gradient(to right, #1e40af, #2563eb);
+}
+
+/* Success message */
+.success-message {
+  margin-bottom: 24px;
+  padding: 16px;
+  border-radius: 1rem;
+  background: #d1fae5;
+  color: #065f46;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Success popup modal */
+.success-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #d1fae5; /* light green */
+  color: #065f46; /* dark green */
+  padding: 24px 40px;
+  border-radius: 1.5rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  font-weight: 600;
+  text-align: center;
+  z-index: 1000;
+  animation: popupFade 0.3s ease-out;
+}
+
+@keyframes popupFade {
+  0% { opacity: 0; transform: translate(-50%, -55%); }
+  100% { opacity: 1; transform: translate(-50%, -50%); }
+}
+
+/* Optional overlay behind popup */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.2);
+  z-index: 999;
+}
